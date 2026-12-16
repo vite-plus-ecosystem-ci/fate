@@ -19,8 +19,8 @@ catalog:
   react-dom: 19.3.1
   '@types/react': 19.3.3
   '@types/react-dom': 19.3.0
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
-  vite-plus: 0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.660affa53ce654d80433532ab9db25b11ada150f
+  vite-plus: 0.0.0-commit.660affa53ce654d80433532ab9db25b11ada150f
   vitest: 5.1.2
   '@vitest/coverage-v8': 5.1.2
 
@@ -59,6 +59,15 @@ minimumReleaseAgeExclude:
   - '@trpc/client@11.36.15'
   - '@trpc/server@11.36.15'
   - vitest-pool-fastforks@0.1.7
+  - '@tsrs/darwin-arm64@7.1.0-rc.5'
+  - '@tsrs/darwin-x64@7.1.0-rc.5'
+  - '@tsrs/linux-arm64-gnu@7.1.0-rc.5'
+  - '@tsrs/linux-arm64-musl@7.1.0-rc.5'
+  - '@tsrs/linux-x64-gnu@7.1.0-rc.5'
+  - '@tsrs/linux-x64-musl@7.1.0-rc.5'
+  - '@tsrs/win32-arm64@7.1.0-rc.5'
+  - '@tsrs/win32-x64@7.1.0-rc.5'
+  - tsrs@7.1.0-rc.5
 peerDependencyRules:
   allowAny:
     - vite
